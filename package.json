@@ -1,0 +1,1 @@
+{"name":"starnews-sports-dashboard","version":"1.0.0","description":"Interactive football stats dashboard for the Cameroonian Elite One league","scripts":{"start":"react-scripts start","build":"react-scripts build"},"dependencies":{"react":"^18.2.0","react-dom":"^18.2.0","react-scripts":"5.0.1","recharts":"^2.10.0","typescript":"^5.0.0"}}
